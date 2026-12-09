@@ -1,5 +1,10 @@
 .env
 venv/
-fastapi-realworld-example-app/
-synthetic-fastapi-realworld-example-app/
 __pycache__/
+synthetic-*/
+anonymization_ledger.json
+argus_baseline/
+habit-manager/
+wip/
+profile.json
+review_report.md
